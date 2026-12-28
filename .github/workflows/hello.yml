@@ -1,0 +1,8 @@
+name: Hello                             #ワークフロー名
+on: push                                #イベント
+jobs:                                   #ジョブ名
+    hello:                              #ジョブID
+       runs-on: ubuntu-latest           #実行環境
+       steps:                           #ステップ
+            - run: echo "Hello, world!" #コマンド実行
+            - uses: actions/checkout@v4 #アクション呼び出し
